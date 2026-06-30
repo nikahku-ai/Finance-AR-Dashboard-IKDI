@@ -1,0 +1,6 @@
+{
+  "name": "Finance AR Dashboard V4",
+  "description": "Dashboard Finance Account Receivable & Collection Management untuk PT. Inovasi Kemasan Digital Indonesia (IKDI)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
